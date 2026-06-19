@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fintech Dashboard</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-slate-100 text-slate-800">
+
+  <main class="min-h-screen p-4 md:p-8">
+    <section class="max-w-7xl mx-auto">
+
+      <header class="dashboard-header">
+        <div>
+          <h1 class="text-2xl md:text-3xl font-bold text-slate-900">
+            💳 Fintech Dashboard
+          </h1>
+
+          <p class="text-slate-500">
+            Acompanhe receitas, despesas, investimentos e metas financeiras.
+          </p>
+        </div>
+
+        <nav class="menu">
+          <a href="#">Dashboard</a>
+          <a href="#">Transações</a>
+          <a href="#">Metas</a>
+        </nav>
+      </header>
+
+      <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+        <div class="card">
+          <span class="icon">💰</span>
+          <p class="card-label">Saldo atual</p>
+          <h2 class="card-value text-green-600 font-extrabold">R$ 4.850,00</h2>
+        </div>
+
+        <div class="card">
+          <span class="icon">📈</span>
+          <p class="card-label">Receitas</p>
+          <h2 class="card-value text-blue-600">R$ 6.200,00</h2>
+        </div>
+
+        <div class="card">
+          <span class="icon">📉</span>
+          <p class="card-label">Despesas</p>
+          <h2 class="card-value text-red-500">R$ 1.350,00</h2>
+        </div>
+
+        <div class="card">
+          <span class="icon">📊</span>
+          <p class="card-label">Investimentos</p>
+          <h2 class="card-value text-blue-600">R$ 1.500,00</h2>
+        </div>
+      </section>
+
+      <section class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+
+        <div class="panel lg:col-span-2">
+          <div class="panel-title">
+            <h2>Últimas transações</h2>
+            <span>Junho 2026</span>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full">
+              <thead>
+                <tr class="border-b">
+                  <th class="text-left py-3">Descrição</th>
+                  <th class="text-left py-3">Categoria</th>
+                  <th class="text-left py-3">Data</th>
+                  <th class="text-right py-3">Valor</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr class="border-b">
+                  <td class="py-3">Mercado</td>
+                  <td>Alimentação</td>
+                  <td>10/06/2026</td>
+                  <td class="text-right text-red-500">- R$ 180,00</td>
+                </tr>
+
+                <tr class="border-b">
+                  <td class="py-3">Salário</td>
+                  <td>Receita</td>
+                  <td>05/06/2026</td>
+                  <td class="text-right text-green-600">+ R$ 3.200,00</td>
+                </tr>
+
+                <tr class="border-b">
+                  <td class="py-3">Transporte</td>
+                  <td>Mobilidade</td>
+                  <td>09/06/2026</td>
+                  <td class="text-right text-red-500">- R$ 90,00</td>
+                </tr>
+
+                <tr>
+                  <td class="py-3">Investimento</td>
+                  <td>Renda Fixa</td>
+                  <td>08/06/2026</td>
+                  <td class="text-right text-blue-600">R$ 500,00</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <aside class="panel">
+          <div class="panel-title">
+            <h2>Meta financeira</h2>
+            <span>50%</span>
+          </div>
+
+          <p class="text-slate-500 mb-4">Notebook para estudos</p>
+
+          <div class="progress">
+            <div class="progress-bar"></div>
+          </div>
+
+          <p class="text-sm text-slate-600 mt-4">
+            R$ 2.500,00 de R$ 5.000,00
+          </p>
+        </aside>
+
+      </section>
+
+      <footer class="mt-8 text-center text-slate-500 text-sm">
+        <p>Fintech Dashboard © 2026</p>
+        <p>Desenvolvido por Guilherme Pedroso</p>
+      </footer>
+
+    </section>
+  </main>
+
+</body>
+</html>
